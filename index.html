@@ -50,6 +50,29 @@ p{color:#bbb;line-height:1.6;max-width:560px;margin:14px auto}
 <div class="card">
 <h2>Unduhan</h2>
 <p>Versi V3<br>Download Auralys Visualizer versi terbaru di bawah ini</p>
+  <div style="display:flex;gap:28px;margin:20px 0 4px">
+<div>
+<div id="dlCount" style="font-size:34px;font-weight:bold">0</div>
+<div style="font-size:12px;letter-spacing:2px;opacity:.7">UNDUHAN</div>
+</div>
+<div style="border-left:1px solid #555;padding-left:28px">
+<div style="font-size:34px;font-weight:bold">V3</div>
+<div style="font-size:12px;letter-spacing:2px;opacity:.7">VERSI</div>
+</div>
+</div>
+<script>
+(function(){
+var u="https://abacus.jasoncameron.dev/";
+var n="auralys-visualizer-notesprime6/downloads-v3";
+function tampil(v){
+document.getElementById("dlCount").textContent=Number(v||0).toLocaleString("id-ID");
+}
+fetch(u+"get/"+n).then(r=>r.json()).then(d=>tampil(d.value)).catch(()=>{});
+document.querySelector("a[href*='mediafire']").addEventListener("click",function(){
+fetch(u+"hit/"+n,{keepalive:true}).then(r=>r.json()).then(d=>tampil(d.value)).catch(()=>{});
+});
+})();
+  </script>
 </div>
 <a class="btn" href="https://www.mediafire.com/file/orf1swhq7xcq10m/auralys++visualizer_3.apk/file">Download Auralys Visualizer V3</a>
 
