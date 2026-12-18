@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://notesprime6-png.github.io/Auralys-visualizer/sitemap.xml
