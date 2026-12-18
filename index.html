@@ -86,4 +86,19 @@ fetch(u+"hit/"+n,{keepalive:true}).then(r=>r.json()).then(d=>tampil(d.value)).ca
 
 <p>© 2026 Auralys Visualizer</p>
 </body>
+  <script>
+(function(){
+var a=document.querySelector("a[href*='mediafire']");
+var b=a.cloneNode(true);
+a.replaceWith(b);
+b.addEventListener("click",function(e){
+e.preventDefault();
+fetch("https://abacus.jasoncameron.dev/hit/auralys-visualizer-notesprime6/downloads-v3")
+.then(r=>r.json()).then(d=>{
+document.getElementById("dlCount").textContent=Number(d.value).toLocaleString("id-ID");
+setTimeout(function(){location.href=b.href;},600);
+}).catch(function(){location.href=b.href;});
+});
+})();
+  </script>
 </html>
